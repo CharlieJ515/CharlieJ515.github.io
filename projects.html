@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Portfolio</title>
+    <meta name="description" content="Selected placeholder projects with context, tools, and outcomes.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-page="projects">
+    <header class="site-header">
+      <a class="site-mark" href="index.html" aria-label="Home"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10.8 12 3l9 7.8"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span><span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="projects.html">Projects</a>
+        <a href="study.html">Study</a>
+        <a href="notes.html">Notes</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-intro">
+        <p class="eyebrow">Projects</p>
+        <h1>Small systems, clear questions, and notes on what the work changed.</h1>
+        <p>These are realistic placeholders. The final version should favor a few well-explained projects over a long list of repositories.</p>
+      </section>
+
+      <section class="project-list" aria-label="Project list">
+        <article class="project-card" id="markdown-knowledge-map">
+          <div>
+            <p class="status">Prototype</p>
+            <h2>Markdown Knowledge Map</h2>
+            <p>A static note browser that renders selected Obsidian Markdown files and turns simple wiki links into public web links.</p>
+          </div>
+          <dl>
+            <div><dt>Tools</dt><dd>HTML, CSS, JavaScript, Markdown</dd></div>
+            <div><dt>Question</dt><dd>How can private notes become useful public pages without publishing the whole vault?</dd></div>
+            <div><dt>Learned</dt><dd>Public notes need curation, stable filenames, and explicit context for readers.</dd></div>
+          </dl>
+          <a class="text-link" href="notes.html?note=markdown-knowledge-map">Related note</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <p class="status">Course project</p>
+            <h2>Course Planner</h2>
+            <p>A small planner that models prerequisites as a graph and suggests course sequences under workload constraints.</p>
+          </div>
+          <dl>
+            <div><dt>Tools</dt><dd>Python, graph traversal, simple UI sketches</dd></div>
+            <div><dt>Question</dt><dd>Which constraints matter when planning a realistic semester?</dd></div>
+            <div><dt>Learned</dt><dd>Recommendation tools become more useful when they explain tradeoffs instead of only ranking options.</dd></div>
+          </dl>
+          <a class="text-link" href="notes.html?note=graph-search">Related note</a>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <p class="status">Reading experiment</p>
+            <h2>Storage Engine Sketchbook</h2>
+            <p>A set of small diagrams and notes comparing logs, indexes, compaction, and failure recovery.</p>
+          </div>
+          <dl>
+            <div><dt>Tools</dt><dd>Markdown, diagrams, pseudocode</dd></div>
+            <div><dt>Question</dt><dd>What does a database hide behind a simple write operation?</dd></div>
+            <div><dt>Learned</dt><dd>Performance questions are easier to reason about when the data movement is visible.</dd></div>
+          </dl>
+          <a class="text-link" href="study.html">Reading context</a>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Project entries are placeholders for now.</p>
+      <a href="notes.html">Notes</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
